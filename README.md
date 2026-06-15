@@ -4,7 +4,7 @@
 
 ### Integrantes
 
-* André Debiazzi — RM 569068
+* André Debiazzi — RM 569062
 * Lucas Barros — RM 571528
 * Renan Eskildssen — RM 571097
 * Kaique da Silva Assis — RM 572718
