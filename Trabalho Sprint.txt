@@ -8,3 +8,6 @@ RM dos Integrantes:
 
 Link do vídeo:
 https://youtu.be/aNgjf3nJ6EI
+
+Link do Git:
+https://github.com/KaiqueKai/energia-sustentabilidade-sprint2
